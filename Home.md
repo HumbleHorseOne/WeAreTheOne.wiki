@@ -1,1 +1,1 @@
-Welcome to the WeAreTheOne wiki!
+所有的人類來自同一個源頭, so we are the one
